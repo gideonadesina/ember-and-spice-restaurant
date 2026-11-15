@@ -22,7 +22,7 @@ Form checked on 15 November 2026: [ABUAD project submission](https://forms.gle/X
 | PROBELM ENCOUNTERED( IF NOT , PUT NIL) * | Mobile browsers displayed decorative symbols as emoji; fixed by drawing the logo and arrows as SVG. External Google Maps rendering was unreliable during testing, so a direct map link is also provided. |
 | Ownership and correct-links confirmation * | Read the declaration and confirm it personally if accurate. |
 
-The form was inspected only; no answers were entered or submitted. Complete your name, matric number, actual semester and level, and the personal confirmation before submitting. Student identity placeholders remain in README until you replace them.
+The form was inspected only; no answers were entered or submitted. Use the completed student details in README for your name and matric number, select your actual semester and level, and review the personal confirmation before submitting.
 
 ## Before handing in
 

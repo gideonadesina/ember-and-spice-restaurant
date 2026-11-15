@@ -31,6 +31,13 @@ const label = process.argv[3] || "local";
           waitUntil: "domcontentloaded",
           timeout: 90000,
         });
+        // A mobile navigation can reach DOMContentLoaded before the stylesheet
+        // has applied. Check the rendered colour after CSS is ready.
+        await page.waitForFunction(
+          () => getComputedStyle(document.querySelector('.brand-mark')).color === 'rgb(233, 172, 131)',
+          null,
+          { timeout: 30000 },
+        );
         const check = await page.evaluate(function () {
           const mark = document.querySelector(".brand-mark svg");
           const dimensions = mark.getBoundingClientRect();

@@ -1360,6 +1360,7 @@ blockquote {
 /* ===== DRAWN ICONS: consistent colour on iOS, without emoji glyphs ===== */
 .spark-icon,
 .arrow-icon {
+  color: inherit;
   display: inline-block;
   width: 1em;
   height: 1em;
