@@ -1356,3 +1356,13 @@ blockquote {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ===== DRAWN ICONS: consistent colour on iOS, without emoji glyphs ===== */
+.spark-icon,
+.arrow-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.1em;
+  flex-shrink: 0;
+}

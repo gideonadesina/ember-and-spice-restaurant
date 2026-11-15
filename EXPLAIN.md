@@ -15,16 +15,16 @@ Every document starts with a doctype, language, head metadata and body. The head
 | Element | Actual example | Purpose |
 | --- | --- | --- |
 | header | index.html:58 | Shared sticky header |
-| nav | index.html:68 | Main navigation, labelled for assistive technology |
-| main | index.html:96 | The page's main content; skip-link destination |
-| section | index.html:98 | Group related content with a heading |
-| article | services.html:164 | A self-contained dish or service |
-| aside | about.html:221 | Supporting concept statistics; contact details use aside too |
-| figure/figcaption | index.html:257 | Group a photo or quotation with its caption |
-| ol/li | about.html:189 | Numbered objectives |
-| dl/dt/dd | contact.html:123 | Contact labels and their details |
-| form/label/input/textarea | contact.html:178 | Labelled enquiry fields |
-| footer | index.html:364 | Shared links, hours and demonstration notice |
+| nav | index.html:81 | Main navigation, labelled for assistive technology |
+| main | index.html:124 | The page's main content; skip-link destination |
+| section | index.html:126 | Group related content with a heading |
+| article | services.html:192 | A self-contained dish or service |
+| aside | about.html:249 | Supporting concept statistics; contact details use aside too |
+| figure/figcaption | index.html:402 | Group a photo or quotation with its caption |
+| ol/li | about.html:217 | Numbered objectives |
+| dl/dt/dd | contact.html:151 | Contact labels and their details |
+| form/label/input/textarea | contact.html:206 | Labelled enquiry fields |
+| footer | index.html:524 | Shared links, hours and demonstration notice |
 
 Buttons perform actions. Links take you somewhere. The mobile button updates aria-expanded, current-page links use aria-current, fields reference their errors through aria-describedby, and error/success announcements use live regions. Width and height attributes reserve image space; loading="lazy" defers below-the-fold photos.
 

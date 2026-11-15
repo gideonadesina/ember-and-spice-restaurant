@@ -3,7 +3,7 @@
 - Public website: https://ember-and-spice-restaurant-sepia.vercel.app
 - Public repository: https://github.com/gideonadesina/ember-and-spice-restaurant
 - Hosting: Vercel, lecturer-approved; public access confirmed.
-- Actual commits after this delivery-report commit: **19**.
+- Actual commits through the phone-icon correction: **21**.
 - Four pages: Home, About, Menu/Services and Contact.
 - Restaurant setting: **Ado-Ekiti, Ekiti State**, updated at the owner's request.
 - Handwritten semantic HTML, CSS Grid/Flexbox/media queries and vanilla JavaScript; no framework/build step.
@@ -13,4 +13,6 @@
 
 Remaining verification limitation: Google Maps tiles did not reliably finish rendering in the test environment; the embedded map URL and direct-link fallback are included.
 
-Personally complete **[MY NAME]** and **[MATRIC NO]**, practise EXPLAIN.md, and submit the two links using SUBMISSION.md. The separate submission form was not supplied, so inspect it for any additional personal fields/uploads. The demo form does not send messages or reserve tables.
+Personally complete **[MY NAME]** and **[MATRIC NO]**, practise EXPLAIN.md, and submit the two links using SUBMISSION.md. The actual Google form was checked on 15 November 2026; the checklist now includes its semester, level, course title and personal confirmation fields. Choose **Other → Vercel** for deployment platform. The demo form does not send messages or reserve tables.
+
+Phone correction: the logo and diagonal arrows are drawn SVG paths instead of emoji-capable text characters. Local mobile checks passed on all four pages in Chromium and WebKit.

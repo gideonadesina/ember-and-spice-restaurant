@@ -35,6 +35,7 @@ The form checks required fields, an email regex and name/subject/message minimum
 - Google Fonts: Playfair Display and DM Sans, with Georgia/Arial fallbacks and font preconnections.
 - Ten local WebP photos, all under 300 KB, with declared dimensions and lazy loading below the fold.
 - Page-specific titles/descriptions, Open Graph metadata and an SVG favicon.
+- Drawn SVG brand marks and arrows keep their intended colour on phones instead of turning into emoji.
 
 Core layout, navigation, filtering, validation, theme and opening logic do not depend on libraries. Swiper also has a small handwritten fallback.
 

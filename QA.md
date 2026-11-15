@@ -1,5 +1,13 @@
 # Executed QA report
 
+## Follow-up: mobile logo correction — 15 November 2026
+
+An iPhone screenshot revealed that the eight-spoked text symbol rendered as a green emoji and diagonal text arrows rendered as blue emoji. Those characters have been replaced throughout all four pages with inline SVG paths inheriting the intended colour. The markup remains decorative and hidden from screen readers.
+
+The focused mobile suite checked all four pages in Chromium and WebKit using iPhone 13 device settings: eight checks passed. Every header logo was an SVG, measured about 37.6 × 37.6 CSS pixels, inherited the ember colour rgb(233, 172, 131), and had no horizontal overflow. No original emoji-capable star or diagonal-arrow characters remained in page text. Structural HTML and local-link checks were also rerun and passed.
+
+Evidence: `qa/local-phone-icons-results.json`. Reproduce with `node qa/phone-icons-check.cjs`, or pass the production URL as its first argument. This is browser/device emulation, not a claim of testing on physical iPhone hardware. Earlier results below describe the initial release.
+
 Website: https://ember-and-spice-restaurant-sepia.vercel.app  
 Repository: https://github.com/gideonadesina/ember-and-spice-restaurant  
 Date: 7 November 2026

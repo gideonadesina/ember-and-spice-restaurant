@@ -1,24 +1,28 @@
 # COM 105 submission checklist
 
-## Fields identified in the supplied brief
+Form checked on 15 November 2026: [ABUAD project submission](https://forms.gle/Xw1obNWje2d6D5kNA). The rows below follow the actual form. An asterisk marks a required question.
+
+## Copy-ready form entries
 
 | Field | Value |
 | --- | --- |
-| Full name | **[MY NAME] — replace personally** |
-| Matric number | **[MATRIC NO] — replace personally** |
-| Department | Computer Science |
-| Course | COM 105 |
-| Business/organisation | Ember & Spice |
-| Business type | Fictional premium modern Nigerian grill |
-| Location | Ado-Ekiti, Ekiti State — updated at the owner's request |
-| Description | A responsive four-page restaurant website using semantic HTML, CSS Flexbox/Grid and vanilla JavaScript |
-| Website URL | https://ember-and-spice-restaurant-sepia.vercel.app |
-| GitHub URL | https://github.com/gideonadesina/ember-and-spice-restaurant |
-| Hosting platform | **Vercel — lecturer-approved** |
-| Pages | Home, About, Menu/Services, Contact |
-| Technologies | HTML5, CSS3, Flexbox, Grid, media queries, vanilla JavaScript; CDN enhancements listed in README |
+| FULL NAME * | **[MY NAME] — enter personally** |
+| MATRIC NUMBER/REGISTRATION NUMBER * | **[MATRIC NO] — enter personally** |
+| SEMESTER * | Select your actual FIRST SEMESTER or SECOND SEMESTER |
+| DEPARTMENT * | Computer Science |
+| COURSE TITLE * | Select **HTML/CSS/JAVASCRIPT** |
+| COURSE CODE | COM 105 |
+| BRIEFLY DESCRIBE YOUR PROJECT * | A responsive four-page website for Ember & Spice, a fictional Nigerian restaurant in Ado-Ekiti. Built with semantic HTML, handwritten CSS using Flexbox, Grid and media queries, and vanilla JavaScript. Features include menu filtering, mobile navigation, a saved colour theme, a gallery, a testimonial carousel and contact-form validation. The demonstration form does not send messages. |
+| PROJECT TITLE | Ember & Spice — Responsive Restaurant Website |
+| LEVEL * | Select your actual level: 100, 200, 300 or 400 |
+| GITHUB REPOSITORY LINK * | https://github.com/gideonadesina/ember-and-spice-restaurant |
+| HOSTING(LIVE PROJECT )LINK | https://ember-and-spice-restaurant-sepia.vercel.app |
+| DEPLOYMENT PLATFORM (ONLY FREE PLATFORM USED) | Select **Other**, then enter **Vercel** — lecturer-approved |
+| ADDITIONAL COMMENT | Four separate pages: Home, About, Menu/Services and Contact. Includes a presentation guide and recorded local/production browser tests. |
+| PROBELM ENCOUNTERED( IF NOT , PUT NIL) * | Mobile browsers displayed decorative symbols as emoji; fixed by drawing the logo and arrows as SVG. External Google Maps rendering was unreliable during testing, so a direct map link is also provided. |
+| Ownership and correct-links confirmation * | Read the declaration and confirm it personally if accurate. |
 
-The separate submission form was described but not supplied. These are all fields named or identifiable in the supplied brief; inspect the actual form for extra personal fields, uploads or declarations.
+The form was inspected only; no answers were entered or submitted. Complete your name, matric number, actual semester and level, and the personal confirmation before submitting. Student identity placeholders remain in README until you replace them.
 
 ## Before handing in
 
@@ -29,6 +33,8 @@ The separate submission form was described but not supplied. These are all field
 - [ ] Demonstrate Grid, Flexbox, breakpoints and JavaScript using EXPLAIN.md.
 - [ ] Demonstrate invalid and valid form submissions; explain that nothing is sent.
 - [ ] Practise the five-minute walkthrough and a small personal code change.
-- [ ] Enter **Vercel** as the approved hosting platform.
+- [ ] Select **HTML/CSS/JAVASCRIPT** for course title and enter **COM 105** for course code.
+- [ ] Choose the correct semester and level.
+- [ ] Select **Other** and enter **Vercel** as the approved hosting platform.
 - [ ] Submit both public links and anything else required by the actual form.
 - [ ] Acknowledge AI assistance as required by your institution and only claim work you understand.

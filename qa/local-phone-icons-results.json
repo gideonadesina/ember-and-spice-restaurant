@@ -1,0 +1,94 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "date": "2026-11-15T18:08:51.970Z",
+  "results": [
+    {
+      "browser": "chromium",
+      "file": "index.html",
+      "logoIsSvg": true,
+      "logoColour": "rgb(233, 172, 131)",
+      "logoWidth": 37.59375,
+      "logoHeight": 37.59375,
+      "emojiSymbols": false,
+      "arrows": 6,
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "file": "about.html",
+      "logoIsSvg": true,
+      "logoColour": "rgb(233, 172, 131)",
+      "logoWidth": 37.59375,
+      "logoHeight": 37.59375,
+      "emojiSymbols": false,
+      "arrows": 2,
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "file": "services.html",
+      "logoIsSvg": true,
+      "logoColour": "rgb(233, 172, 131)",
+      "logoWidth": 37.59375,
+      "logoHeight": 37.59375,
+      "emojiSymbols": false,
+      "arrows": 5,
+      "overflow": false
+    },
+    {
+      "browser": "chromium",
+      "file": "contact.html",
+      "logoIsSvg": true,
+      "logoColour": "rgb(233, 172, 131)",
+      "logoWidth": 37.59375,
+      "logoHeight": 37.59375,
+      "emojiSymbols": false,
+      "arrows": 3,
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "file": "index.html",
+      "logoIsSvg": true,
+      "logoColour": "rgb(233, 172, 131)",
+      "logoWidth": 37.59375,
+      "logoHeight": 37.59375,
+      "emojiSymbols": false,
+      "arrows": 6,
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "file": "about.html",
+      "logoIsSvg": true,
+      "logoColour": "rgb(233, 172, 131)",
+      "logoWidth": 37.59375,
+      "logoHeight": 37.59375,
+      "emojiSymbols": false,
+      "arrows": 2,
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "file": "services.html",
+      "logoIsSvg": true,
+      "logoColour": "rgb(233, 172, 131)",
+      "logoWidth": 37.59375,
+      "logoHeight": 37.59375,
+      "emojiSymbols": false,
+      "arrows": 5,
+      "overflow": false
+    },
+    {
+      "browser": "webkit",
+      "file": "contact.html",
+      "logoIsSvg": true,
+      "logoColour": "rgb(233, 172, 131)",
+      "logoWidth": 37.59375,
+      "logoHeight": 37.59375,
+      "emojiSymbols": false,
+      "arrows": 3,
+      "overflow": false
+    }
+  ]
+}
