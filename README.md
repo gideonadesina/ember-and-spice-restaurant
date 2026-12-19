@@ -9,7 +9,6 @@ A fictional premium Nigerian grill, now set in **Ado-Ekiti, Ekiti State**, follo
 ## Student information
 
 Full name: **Adesina Gideon Ayodele**  
-Matric number: **202660167091GH**  
 Department: **Computer Science**  
 Course: **COM 105**
 
